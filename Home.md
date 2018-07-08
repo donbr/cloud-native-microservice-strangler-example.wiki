@@ -1,8 +1,10 @@
 Welcome to the cloud-native-microservice-strangler-example wiki!
 
-* Used the following version of the [Pivotal Cloud Foundry Dev](https://pivotal.io/platform/pcf-tutorials/getting-started-with-pivotal-cloud-foundry-dev/introduction) environment
+# Current Status
+* Successfully tested [Pivotal Cloud Foundry Dev](https://pivotal.io/platform/pcf-tutorials/getting-started-with-pivotal-cloud-foundry-dev/introduction) environment
   * use **deploy.sh** after starting up PCF Dev environment
 * Did not have time to debug docker issues
   * uses **run.sh** to deploy to Docker containers
-* currently working on updating code to isolate legacy-edge service
-  * currently registering itself with Eureka
+* currently working on
+  * legacy-edge service - need to update the service so that it doesn't register itself with Eureka
+  * profile-web page - OAuth2 authentication is not working currently
