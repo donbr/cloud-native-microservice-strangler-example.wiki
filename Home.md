@@ -1,4 +1,5 @@
-Welcome to the cloud-native-microservice-strangler-example wiki!
+# Dependency
+* uses a separate GitHub repository for the [Config Server](https://github.com/donbr/legacy-strangler-microservice-config)
 
 # Current Status
 * Successfully tested [Pivotal Cloud Foundry Dev](https://pivotal.io/platform/pcf-tutorials/getting-started-with-pivotal-cloud-foundry-dev/introduction) environment
