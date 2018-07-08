@@ -1,3 +1,8 @@
+# Recompile all modules
+```bash
+mvn clean install -DskipDockerBuild
+```
+
 # Deploy single application
 ```bash
 cf push -b https://github.com/cloudfoundry/java-buildpack.git
