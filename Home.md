@@ -1,5 +1,6 @@
 # Dependencies
 * uses a separate GitHub repository for the [Config Server](https://github.com/donbr/legacy-strangler-microservice-config)
+  * based on current behavior, I don't think it's being used for all services (it may be for some)
 
 # Current Status
 * Successfully tested [Pivotal Cloud Foundry Dev](https://pivotal.io/platform/pcf-tutorials/getting-started-with-pivotal-cloud-foundry-dev/introduction) environment
