@@ -1,0 +1,20 @@
+# Uninstall applications
+```bash
+cf delete -r -f discovery-service
+cf delete -r -f config-service
+cf delete -r -f user-service
+cf delete -r -f edge-service
+cf delete -r -f customer-service
+cf delete -r -f legacy-edge
+cf delete -r -f profile-service
+cf delete -r -f profile-web
+```
+
+# Uninstall services
+```bash
+cf delete-service -f config-service
+cf delete-service -f customer-service
+cf delete-service -f discovery-service
+cf delete-service -f edge-service
+cf delete-service -f user-service
+```
