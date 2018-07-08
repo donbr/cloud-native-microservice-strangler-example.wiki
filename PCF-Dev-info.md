@@ -1,5 +1,5 @@
 # Starting up the environment
-* initial set up the server with 10 GB of memory
+* initial set up of the PCF Dev environment with 10 GB of memory
 ```bash
 cf start dev -m 10000
 ```
