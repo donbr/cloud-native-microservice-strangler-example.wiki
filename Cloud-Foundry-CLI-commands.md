@@ -8,7 +8,7 @@ mvn clean install -DskipDockerBuild
 cf push -b https://github.com/cloudfoundry/java-buildpack.git
 ```
 
-# Uninstall applications
+# Remove applications
 ```bash
 cf delete -r -f discovery-service
 cf delete -r -f config-service
@@ -20,7 +20,7 @@ cf delete -r -f profile-service
 cf delete -r -f profile-web
 ```
 
-# Delete custom services
+# Remove custom services
 ```bash
 cf delete-service -f config-service
 cf delete-service -f customer-service
@@ -29,7 +29,7 @@ cf delete-service -f edge-service
 cf delete-service -f user-service
 ```
 
-# Delete backing services
+# Remove backing services
 ```bash
 cf delete-service -f user-db
 cf delete-service -f shared-db
