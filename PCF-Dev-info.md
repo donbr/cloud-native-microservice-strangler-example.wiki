@@ -18,5 +18,9 @@ cf stop dev
 cf destroy dev
 ```
 
-# Console
-URL:  https://apps.local.pcfdev.io/
+# Application URLs
+* PCF Console:  https://apps.local.pcfdev.io/
+* Eureka:  http://discovery-service.local.pcfdev.io/
+* Profile Web App:  http://profile-web.local.pcfdev.io/
+* Legacy
+  * Customer Service:  http://customer-service.local.pcfdev.io/v1/customers/user
