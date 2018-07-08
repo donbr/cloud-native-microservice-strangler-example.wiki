@@ -10,5 +10,6 @@
 * currently working on
   * legacy-edge service - need to update the service so that it doesn't register itself with Eureka
   * profile-web page - OAuth2 authentication is not working currently
+    * http://user-service-brash-dingo.local.pcfdev.io/uaa/oauth/oauth/authorize
   * zipkin-tracing & hystrix-dashboard
     * if required, need to be started manually (for now)
