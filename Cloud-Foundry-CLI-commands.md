@@ -1,3 +1,8 @@
+# Deploy single application
+```bash
+cf push -b https://github.com/cloudfoundry/java-buildpack.git
+```
+
 # Uninstall applications
 ```bash
 cf delete -r -f discovery-service
