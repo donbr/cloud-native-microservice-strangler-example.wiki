@@ -26,14 +26,14 @@ cf dev destroy
   * Customer Service:  http://customer-service.local.pcfdev.io/v1/customers/user
 
 # backing services
-##PCF Dev
+## PCF Dev
 ```bash
 cf create-service p-mysql 1gb user-db
 cf create-service p-mysql 1gb shared-db
 cf create-service p-mysql 1gb profile-db
 cf create-service p-rabbitmq standard customer-update-mq
 ```
-##IBM Cloud
+## IBM Cloud
 * there will be a charge for these services
 ```bash
 cf create-service compose-for-mysql standard 1gb user-db
