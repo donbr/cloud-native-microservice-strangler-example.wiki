@@ -1,4 +1,4 @@
-# Dependency
+# Dependencies
 * uses a separate GitHub repository for the [Config Server](https://github.com/donbr/legacy-strangler-microservice-config)
 
 # Current Status
