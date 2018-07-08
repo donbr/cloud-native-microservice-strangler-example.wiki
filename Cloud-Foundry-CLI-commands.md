@@ -20,7 +20,7 @@ cf delete -r -f profile-service
 cf delete -r -f profile-web
 ```
 
-# Uninstall custom services
+# Delete custom services
 ```bash
 cf delete-service -f config-service
 cf delete-service -f customer-service
@@ -29,10 +29,27 @@ cf delete-service -f edge-service
 cf delete-service -f user-service
 ```
 
-# Uninstall custom services
+# Delete backing services
 ```bash
 cf delete-service -f user-db
 cf delete-service -f shared-db
 cf delete-service -f profile-db
 cf delete-service -f customer-update-mq
+```
+
+# Create backing services
+## PCF Dev
+```bash
+cf create-service p-mysql 1gb user-db
+cf create-service p-mysql 1gb shared-db
+cf create-service p-mysql 1gb profile-db
+cf create-service p-rabbitmq standard customer-update-mq
+```
+## IBM Cloud
+* there will be a charge for these services
+```bash
+cf create-service compose-for-mysql standard 1gb user-db
+cf create-service compose-for-mysql standard 1gb shared-db
+cf create-service compose-for-mysql standard 1gb profile-db
+cf create-service compose-for-rabbitmq standard customer-update-mq
 ```
