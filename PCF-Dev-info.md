@@ -8,6 +8,11 @@ cf dev start -m 10000
 cf dev start
 ```
 
+# Login to Cloud Foundry
+```bash
+cf login -a https://api.local.pcfdev.io --skip-ssl-validation
+```
+
 # Shutting down the environment
 ```bash
 cf dev stop
